@@ -67,3 +67,4 @@ See `TEST_PLAN.md`. Run the cases after importing the database and creating the 
 - Add GitHub user `bemmy2005` as a repository collaborator (Settings → Collaborators).
 - Submit the repository URL and a short project summary on the LMS.
 - Record a 2–3 minute demo or prepare a live demonstration using `DEMO_GUIDE.md`.
+- https://drive.google.com/file/d/1A-D6QYfPzDCKveMcoweZL3v5zWg9_byJ/view?usp=drive_link
