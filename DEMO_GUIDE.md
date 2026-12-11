@@ -10,3 +10,8 @@ Use this outline when recording your screen or presenting live:
 6. **2:20–2:45 — Technical requirements:** Briefly show `database/schema.sql`, `database/seed.sql`, `TEST_PLAN.md` and explain password hashing, prepared statements, CSRF tokens and the JSON API.
 
 Do not show real student names, phone numbers, or private location information in the recording. Use demonstration accounts and test data.
+## Project Demonstration Video
+
+Watch our School Bus Tracking System demonstration:
+
+[Click here to watch the video](https://drive.google.com/file/d/1A-D6QYfPzDCKveMcoweZL3v5zWg9_byJ/view)
